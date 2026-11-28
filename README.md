@@ -7,7 +7,7 @@
 | Parte | Tema | Notebook | Colab | Vídeo |
 |---|---|---|---|---|
 | **1** | Estatística: tamanho ideal da amostra | `Ana_Ester_Prata_WORKFLOW_PARTE_1.ipynb` | [abrir](https://colab.research.google.com/drive/1NriVmCjVx_HvEXyTZutuZVdnXElt8887) | [assistir](https://www.youtube.com/watch?v=XZjWOWfP0v0) |
-| **2** | Machine Learning com scikit-learn | `Ana_Ester_WORKFLOW_PARTE_2.ipynb` | [abrir](https://colab.research.google.com/drive/1cjWl32w-kDf5lEU0UxsIdn_GZ6UOvxFe) | [assistir]([COLE_AQUI_O_LINK_DO_YOUTUBE_PARTE_2](https://www.youtube.com/watch?v=FuhPk_3WclE)) |
+| **2** | Machine Learning com scikit-learn | `Ana_Ester_WORKFLOW_PARTE_2.ipynb` | [abrir](https://colab.research.google.com/drive/1cjWl32w-kDf5lEU0UxsIdn_GZ6UOvxFe) | [assistir](https://www.youtube.com/watch?v=FuhPk_3WclE)) |
 
 ---
 
